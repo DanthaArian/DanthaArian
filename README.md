@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:7C3AED&height=180&section=header&text=M%20Dantha%20Arianvasya&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=23&pause=1000&color=FFFFFF&center=true&vCenter=true&width=720&lines=Full-Stack+Web+Developer;Building+AI-Powered+Efficiency+Systems;Developing+Payment+%26+API-Integrated+Web+Apps" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=760&lines=Informatics+Student+%26+Eternal+Beginner;Assistant+Implementation+Consultant+%40+Leapfactor;Product+%26+Web+Builder+%7C+Still+Learning+Every+Day" alt="Typing SVG" />
 
 <br/>
 
@@ -16,7 +16,7 @@
   <a href="https://instagram.com/danthaarian">
     <img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="mailto:adananime902@gmail.com">
+  <a href="mailto:danthabkl2020@gmail.com">
     <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
@@ -29,125 +29,70 @@
 
 ## About Me
 
-I'm an Informatics student focused on building full-stack website applications, improving workflow efficiency with AI, and developing digital systems with practical business use cases.
+Hi! I'm an Informatics Engineering undergraduate at **UIN Sunan Gunung Djati Bandung** (GPA: 3.63/4.00) who still feels like a **total beginner** on GitHub—lots of trial and error, re-reading docs, and picking up new things along the way[cite: 1].
 
-My main interests include web platforms, backend systems, REST API integration, payment features, automation, and AI-assisted solutions that make digital products more efficient and useful.
+Day to day, I'm learning and practicing around **IT consulting**, **ERP implementation**, **product building**, **web development**, and **Machine Learning / AI** experiments[cite: 1, 2].
 
 ---
 
-## Current Focus
+## Experience & Highlights
 
 <table>
   <tr>
     <td width="50%">
-      <h3>Full-Stack Web Development</h3>
-      <p>Building scalable web applications from frontend interfaces to backend systems and databases.</p>
+      <h3>Leapfactor (Oct 2026 – Present)</h3>
+      <p><b>Assistant Implementation Consultant</b> — On-site ERP support, troubleshooting, and training for 50+ users[cite: 1].</p>
     </td>
     <td width="50%">
-      <h3>AI-Powered Efficiency</h3>
-      <p>Exploring AI integration to improve productivity, automation, and digital workflow efficiency.</p>
+      <h3>Mudapreneur.ai (Oct 2025 – Oct 2026)</h3>
+      <p><b>Co-Founder & Product Lead</b> — Scaled an AI-powered business platform to 141+ users (54 MSMEs & 10 couriers)[cite: 1].</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3>Payment System Development</h3>
-      <p>Developing payment-related features, transaction flows, and digital business systems.</p>
+      <h3>dCreative Lab (Jul 2025 – Present)</h3>
+      <p><b>Founder & Lead Strategist</b> — Branding, web development, and digital campaigns for 20+ clients[cite: 1].</p>
     </td>
     <td width="50%">
-      <h3>API & System Integration</h3>
-      <p>Creating REST API-based applications and connecting services for practical web solutions.</p>
+      <h3>Research & Content (@danthaarian)</h3>
+      <p>Co-researcher on <code>arXiv:2512.16742</code> (Hajj/Umrah app fraud detection) & tech content creator[cite: 1].</p>
     </td>
   </tr>
 </table>
 
+- **Achievements:** 3rd Place in Digital Startup Business Plan (KST PTKI II), Top 180 National Innovillage Teams (Danantara), 5th Place in National Website Design (HIMIKA CUP Part V)[cite: 1, 2].
+- **Certifications & Training:** Dicoding (AWS Cloud & Gen AI, ML & Deep Learning), Cisco (Introduction to Networks, Linux Essentials), Sarana AI, Danantara Innovillage, EQUIP / Dr. John C. Maxwell[cite: 2].
+
 ---
 
-## Tech Stack
+## Tech Stack (Still Exploring)
 
 <div align="center">
 
-### Frontend
+### Web & UI
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,figma" />
 
-### Backend
+### Programming, Ops & Tools
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel" />
-
-### Database
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
-
-### AI, Tools & Development
-
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,docker,git,github,linux" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/OpenAI_API-0F172A?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini_API-0F172A?style=for-the-badge&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Midtrans-0F172A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Xendit-0F172A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/REST_API-0F172A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Payment_Gateway-0F172A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ERP_Implementation-0F172A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Product_Management-0F172A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Machine_Learning-0F172A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Agile_Workflow-0F172A?style=for-the-badge" />
 
 </div>
 
 ---
 
-## What I Can Build
+## What I'm Practicing
 
 ```txt
-Full-stack websites
-Web-based business platforms
-Admin dashboards
-CRUD applications
-REST API-based applications
-Database-driven systems
-Authentication systems
-Payment gateway integration
-AI-assisted web applications
-Workflow automation tools
-Digital product systems for business, education, and public services
-```
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=DanthaArian&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanthaArian&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DanthaArian&theme=tokyonight&hide_border=true&background=0D1117" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=DanthaArian&theme=tokyo-night&hide_border=true&bg_color=0D1117" />
-
-</div>
-
----
-
-<div align="center">
-
-### Let's Connect
-
-<p>
-  <a href="https://dantha-portofolio.vercel.app">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/dantha-arianvasya/">LinkedIn</a> •
-  <a href="https://instagram.com/danthaarian">Instagram</a> •
-  <a href="mailto:adananime902@gmail.com">Email</a>
-</p>
-
-<br/>
-
-> Building full-stack web applications with AI-powered efficiency and practical digital transaction systems.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1E3A8A,100:0F172A&height=120&section=footer" />
-
-</div>
+Writing cleaner, more maintainable code
+System documentation, SOPs, and ERP implementation notes
+Simple AI/ML experiments and model evaluation
+Building practical web products for real workflows
+Team collaboration (Indonesian: Native, English: Intermediate)
